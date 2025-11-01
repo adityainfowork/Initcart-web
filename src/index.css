@@ -1,0 +1,21 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
+@import "tailwindcss";
+
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+.input-field {
+  @apply w-full border border-gray-300 rounded-lg px-4 py-2 
+  focus:outline-none focus:ring-2 focus:ring-blue-500;
+}
+
+.slick-prev:before, .slick-next:before {
+  color: black !important;
+}
+/* Apply only on mobile devices (up to 768px width) */
+@media (max-width: 768px) {
+  body {
+    overflow-x: hidden; /* disables scrolling */
+  }
+}
